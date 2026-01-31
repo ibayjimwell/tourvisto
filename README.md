@@ -1,4 +1,7 @@
 # 🌍 Tourvisto — Smart Travel Planning Platform
+🌐 **Live App:** [https://tourvisto-app.vercel.app/](https://tourvisto-app.vercel.app/)
+
+---
 
 ![Tourvisto App](public/app-image.png)
 
