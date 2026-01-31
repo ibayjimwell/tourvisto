@@ -148,12 +148,13 @@
         @apply bg-primary text-primary-foreground px-6 py-3 rounded-lg font-medium hover:opacity-90 transition-opacity;
     }
 
-    .card-shadow {
-        @apply shadow-[0_4px_20px_rgba(0, 0, 0, 0.08)] rounded-2xl;
-    }
-
     .rating-badge {
         @apply bg-primary text-primary-foreground px-2 py-1 rounded-md text-xs font-semibold;
+    }
+
+    .card-shadow {
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        @apply rounded-2xl;
     }
 
     .price-badge {
