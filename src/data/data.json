@@ -1,0 +1,326 @@
+{
+  "featuredDestinations": [
+    {
+      "id": 1,
+      "title": "Barcelona Tour",
+      "rating": 3.5,
+      "activities": 196,
+      "image": "barcelona",
+      "size": "large"
+    },
+    {
+      "id": 2,
+      "title": "Australia Tour",
+      "rating": 3.5,
+      "activities": 196,
+      "image": "australia",
+      "size": "small"
+    },
+    {
+      "id": 3,
+      "title": "London, United State",
+      "rating": 3.5,
+      "activities": 196,
+      "image": "london",
+      "size": "medium"
+    },
+    {
+      "id": 4,
+      "title": "Santorini, Greece",
+      "rating": 4.8,
+      "activities": 142,
+      "image": "santorini",
+      "size": "medium"
+    },
+    {
+      "id": 5,
+      "title": "Japan Tour",
+      "rating": 3.5,
+      "activities": 196,
+      "image": "japan",
+      "size": "small"
+    },
+    {
+      "id": 6,
+      "title": "Machu Picchu, Peru",
+      "rating": 4.7,
+      "activities": 89,
+      "image": "peru",
+      "size": "small"
+    },
+    {
+      "id": 7,
+      "title": "Dubai, UAE",
+      "rating": 4.6,
+      "activities": 234,
+      "image": "dubai",
+      "size": "medium"
+    },
+    {
+      "id": 8,
+      "title": "Bali, Indonesia",
+      "rating": 4.9,
+      "activities": 178,
+      "image": "bali",
+      "size": "large"
+    }
+  ],
+  "handpickedTrips": [
+    {
+      "id": 101,
+      "title": "Thornridge Cir. Shiloh",
+      "location": "St George's Ln Singapore",
+      "price": 300,
+      "image": "mountains-illustration",
+      "tags": ["Mountains", "City"]
+    },
+    {
+      "id": 102,
+      "title": "Roraima Tepui",
+      "location": "Canaima Park, Venezuela",
+      "price": 790,
+      "image": "sunset-illustration",
+      "tags": ["Solo travel", "Budget"]
+    },
+    {
+      "id": 103,
+      "title": "Socotra Island",
+      "location": "Yemen",
+      "price": 870,
+      "image": "beach-illustration",
+      "tags": ["Luxury", "Beach"]
+    },
+    {
+      "id": 104,
+      "title": "San Lake Baikal",
+      "location": "Siberia, Russia",
+      "price": 604,
+      "image": "snow-mountains",
+      "tags": ["Sports", "Adventurous"]
+    },
+    {
+      "id": 105,
+      "title": "Anse Source d'Argent",
+      "location": "La Digue, Seychelles",
+      "price": 870,
+      "image": "purple-forest",
+      "tags": ["Beach", "Luxury"]
+    },
+    {
+      "id": 106,
+      "title": "Aysén Region",
+      "location": "Patagonia, Chile",
+      "price": 604,
+      "image": "desert-sunset",
+      "tags": ["Sports", "Adventurous"]
+    },
+    {
+      "id": 107,
+      "title": "Taman Negara",
+      "location": "Peninsular Malaysia",
+      "price": 300,
+      "image": "temple-illustration",
+      "tags": ["Mountains", "Budget"]
+    },
+    {
+      "id": 108,
+      "title": "Zhangye Landform",
+      "location": "Gansu, China",
+      "price": 790,
+      "image": "savanna-sunset",
+      "tags": ["Solo travel", "City"]
+    },
+    {
+      "id": 109,
+      "title": "Maldives Paradise",
+      "location": "North Malé Atoll",
+      "price": 1250,
+      "image": "tropical-island",
+      "tags": ["Luxury", "Beach"]
+    },
+    {
+      "id": 110,
+      "title": "Iceland Aurora",
+      "location": "Reykjavik, Iceland",
+      "price": 980,
+      "image": "northern-lights",
+      "tags": ["Adventurous", "Solo travel"]
+    },
+    {
+      "id": 111,
+      "title": "Egyptian Wonders",
+      "location": "Cairo, Egypt",
+      "price": 650,
+      "image": "egypt-pyramids",
+      "tags": ["Culture", "Budget"]
+    },
+    {
+      "id": 112,
+      "title": "Swiss Adventure",
+      "location": "Interlaken, Switzerland",
+      "price": 1100,
+      "image": "swiss-alps",
+      "tags": ["Mountains", "Luxury"]
+    },
+    {
+      "id": 113,
+      "title": "Amazon Expedition",
+      "location": "Manaus, Brazil",
+      "price": 890,
+      "image": "rainforest",
+      "tags": ["Adventurous", "Nature"]
+    },
+    {
+      "id": 114,
+      "title": "Amalfi Coast",
+      "location": "Positano, Italy",
+      "price": 750,
+      "image": "mediterranean",
+      "tags": ["Beach", "Culture"]
+    },
+    {
+      "id": 115,
+      "title": "Safari Dreams",
+      "location": "Serengeti, Tanzania",
+      "price": 1450,
+      "image": "savanna-sunset",
+      "tags": ["Wildlife", "Luxury"]
+    },
+    {
+      "id": 116,
+      "title": "Cherry Blossom Tour",
+      "location": "Kyoto, Japan",
+      "price": 920,
+      "image": "temple-illustration",
+      "tags": ["Culture", "Nature"]
+    }
+  ],
+  "tripDetails": {
+    "id": 106,
+    "mainTitle": "5-Day Japan Highlights: Culture, Food and Adventure",
+    "duration": "5 day plan",
+    "locations": "Tokyo, Kyoto, Osaka",
+    "tripName": "5-Day Japan Adventure",
+    "subtitle": "Luxury, Diversity, and Harmony",
+    "price": 604,
+    "rating": 4.9,
+    "maxRating": 5.0,
+    "tags": ["Luxury", "Beach", "Mountains", "Budget"],
+    "description": "Experience the best of Japan in 5 unforgettable days, traveling through Tokyo, Kyoto, and Osaka. From the bustling streets of Shibuya to the historic temples of Kyoto and the vibrant food scene in Osaka, this itinerary blends culture, sightseeing, and local flavors.",
+    "additionalInfo": "Relax in a Hakone onsen, explore ancient shrines, and indulge in authentic Japanese cuisine—all while enjoying seamless travel on the Shinkansen. 🚄",
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Arrival in Tokyo & Shibuya Exploration",
+        "activities": [
+          "Arrive at Narita/Haneda Airport & check-in at hotel",
+          "Visit Shibuya Crossing & Hachiko Statue",
+          "Explore Shinjuku for city views at Tokyo Metropolitan Govt. Building",
+          "Dinner at an Izakaya in Golden Gai"
+        ]
+      },
+      {
+        "day": 2,
+        "title": "Tokyo Sightseeing & Culture",
+        "activities": [
+          "Morning: Senso-ji Temple in Asakusa",
+          "Afternoon: Akihabara (tech & anime district)",
+          "Evening: Walk around Tokyo Tower & Roppongi"
+        ]
+      },
+      {
+        "day": 3,
+        "title": "Day Trip to Hakone (Mt. Fuji Views)",
+        "activities": [
+          "Take the Hakone Ropeway for a scenic view",
+          "Relax in an onsen (hot spring)",
+          "Visit Lake Ashi & see Fuji in the distance"
+        ]
+      },
+      {
+        "day": 4,
+        "title": "Kyoto – Temples & History",
+        "activities": [
+          "Travel to Kyoto via Shinkansen (bullet train)",
+          "Visit Fushimi Inari Shrine (red torii gates)",
+          "Explore Gion (Geisha district) in the evening"
+        ]
+      },
+      {
+        "day": 5,
+        "title": "Shopping & Departure",
+        "activities": [
+          "Last-minute shopping in Shinsaibashi",
+          "Head to Kansai/Narita Airport for departure"
+        ]
+      }
+    ],
+    "bestTimeToVisit": [
+      {
+        "season": "Spring",
+        "emoji": "🌸",
+        "period": "March–May",
+        "description": "Cherry blossoms in full bloom, mild temperatures."
+      },
+      {
+        "season": "Autumn",
+        "emoji": "🍁",
+        "period": "September–November",
+        "description": "Beautiful fall foliage, comfortable weather."
+      },
+      {
+        "season": "Winter",
+        "emoji": "❄️",
+        "period": "December–February",
+        "description": "Quieter, with snow-covered temples creating a magical scene."
+      },
+      {
+        "season": "Summer",
+        "emoji": "☀️",
+        "period": "June–August",
+        "description": "Hot & humid but lively with festivals like Gion Matsuri."
+      }
+    ],
+    "weatherInfo": [
+      "Spring: 10°C – 20°C (50°F – 68°F)",
+      "Summer: 22°C – 33°C (72°F – 91°F)",
+      "Autumn: 12°C – 25°C (54°F – 77°F)",
+      "Winter: 0°C – 10°C (32°F – 50°F)"
+    ],
+    "galleryImages": ["japan-beach", "japan-tropical", "japan-mountain"]
+  },
+  "popularTrips": [
+    {
+      "id": 105,
+      "title": "Anse Source d'Argent",
+      "location": "La Digue, Seychelles",
+      "price": 870,
+      "image": "purple-forest",
+      "tags": ["Beach", "Luxury"]
+    },
+    {
+      "id": 106,
+      "title": "Aysén Region",
+      "location": "Patagonia, Chile",
+      "price": 604,
+      "image": "desert-sunset",
+      "tags": ["Sports", "Adventurous"]
+    },
+    {
+      "id": 107,
+      "title": "Taman Negara",
+      "location": "Peninsular Malaysia",
+      "price": 300,
+      "image": "temple-illustration",
+      "tags": ["Mountains", "Budget"]
+    },
+    {
+      "id": 108,
+      "title": "Zhangye Landform",
+      "location": "Gansu, China",
+      "price": 790,
+      "image": "savanna-sunset",
+      "tags": ["Solo travel", "City"]
+    }
+  ]
+}
